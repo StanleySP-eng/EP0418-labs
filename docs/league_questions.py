@@ -158,19 +158,21 @@ The question: {q['ask']} The target is {when}.
 The simple rule to beat: {q['baseline_says']}.
 My idea: {idea}
 
-First, check my idea against the data before you write anything. history holds {since}. There is nothing earlier, no other columns, and no weather forecast or internet. If my idea needs something history does not have (past years, a season from another year, wind, temperature, a live feed), say so plainly, then either shrink the idea to what the data can support or fall back to the simple rule. Never write a branch that can only run on data that is not there.
+First, check my idea against the data before you write anything. When the contest runs the function, history holds {since}. There is nothing earlier, no other columns, and no forecast or internet.
+Outside knowledge is welcome (past years, published averages, news, a file I attach), but only as fixed numbers typed into the function: give each one a name in capitals and a comment saying where it came from, and use it together with history. Use only numbers I give you or work out from a file I attach; if my idea needs an outside fact I have not given, do not guess it: tell me what to look up. Cutoffs, window lengths and similar choices are not outside facts: choose them from history yourself and say what you chose.
+If my idea needs something that changes after I submit (a live feed, a forecast) or a column history does not have, say so plainly, then turn it into a fixed number if that makes sense, shrink the idea to what history can support, or fall back to the simple rule. Never write a branch that can only run on data that is not there.
 
 The contest runs the function automatically, so follow these rules exactly:
 1. Name it predict, with exactly one input called history:  def predict(history):
 2. history is a pandas DataFrame that the contest passes in, oldest row first. Its column names are exactly: {names}. What they hold: {q['cols']}.{data}
-3. Do not read any file, do not call the internet and do not ask for input. All the data is already in history. If I attach a data file, look at it only to choose the idea; the function must still take everything from history.
+3. Do not read any file, do not call the internet and do not ask for input. The function uses only history and the fixed numbers typed into it. If I attach a data file, use it to choose the idea or to work out those fixed numbers; the function must never open it.
 4. The first lines of the function print the first date, the last date and the number of rows, so I can see what the code was given.
 5. No try/except that hides a problem. If something fails, let it fail so I can see it.
 6. Return one number with return float(...). Not a list, a table, text, None or NaN.
 7. Use only pandas, numpy and the Python standard library, and finish in under 30 seconds.
 8. Give only the import lines and the function: no example data, no test code, nothing that calls predict.
 
-After the code: one sentence on what the code really does with this data, and one sentence naming any part of my idea you dropped and why. If you dropped nothing, say so."""
+After the code: one sentence on what the code really does with this data, one sentence listing each fixed outside number and its source (or "none"), and one sentence naming any part of my idea you dropped and why. If you dropped nothing, say so."""
 
 
 def load(lab, csv_file):
