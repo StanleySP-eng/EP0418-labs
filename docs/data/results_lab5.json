@@ -1,0 +1,576 @@
+{
+ "lab": "5",
+ "title": "Will Cat A COE break its record?",
+ "close": "2026-11-30",
+ "target": [
+  "after",
+  "2026-11-2"
+ ],
+ "lock": "submit",
+ "history_rows": 2000,
+ "baseline": 130100.0,
+ "entries": [
+  {
+   "name": "Addie",
+   "submitted": "2026-11-27 11:43",
+   "status": "ok",
+   "value": 133006.351,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4216.350999999995
+  },
+  {
+   "name": "Balaji Elakkiya",
+   "submitted": "2026-11-29 09:35",
+   "status": "ok",
+   "value": 133717.994,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4927.994000000006
+  },
+  {
+   "name": "Enzo",
+   "submitted": "2026-11-27 23:22",
+   "status": "ok",
+   "value": 134980.256,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 6190.255999999994
+  },
+  {
+   "name": "haajurudeene",
+   "submitted": "2026-11-27 15:15",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Hpone Hein Htet",
+   "submitted": "2026-11-27 11:42",
+   "status": "ok",
+   "value": 134550.5,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 5760.5
+  },
+  {
+   "name": "Ilhan",
+   "submitted": "2026-11-27 15:28",
+   "status": "ok",
+   "value": 129908.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1118.0
+  },
+  {
+   "name": "Jerrell Goh Jing Rui",
+   "submitted": "2026-11-27 15:29",
+   "status": "ok",
+   "value": 128914.929,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 124.92900000000373
+  },
+  {
+   "name": "Joash V. Wong",
+   "submitted": "2026-11-27 11:45",
+   "status": "ok",
+   "value": 132702.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3912.0
+  },
+  {
+   "name": "Julia Choa Xin Yue",
+   "submitted": "2026-11-27 14:54",
+   "status": "ok",
+   "value": 136751.114,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 7961.114000000001
+  },
+  {
+   "name": "jun fu",
+   "submitted": "2026-11-27 11:44",
+   "status": "ok",
+   "value": 131864.548,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3074.54800000001
+  },
+  {
+   "name": "jyoung",
+   "submitted": "2026-11-27 15:19",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "KAELAN CHIUH TING JEE",
+   "submitted": "2026-11-27 15:20",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Kevin",
+   "submitted": "2026-11-27 11:36",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "kieran aw xu rui",
+   "submitted": "2026-11-27 15:27",
+   "status": "ok",
+   "value": 132599.2,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3809.2000000000116
+  },
+  {
+   "name": "Ko Shao Hong",
+   "submitted": "2026-11-27 15:31",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Kor Zong You",
+   "submitted": "2026-11-27 11:41",
+   "status": "ok",
+   "value": 130479.442,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1689.4419999999955
+  },
+  {
+   "name": "Lim Xu Kang",
+   "submitted": "2026-11-27 11:35",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Loh Hao Chen Jayven",
+   "submitted": "2026-11-27 12:43",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Matthew",
+   "submitted": "2026-11-27 15:54",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Max Tum",
+   "submitted": "2026-11-27 11:43",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "MUSTAFA MEHREEN",
+   "submitted": "2026-11-27 11:30",
+   "status": "ok",
+   "value": 133701.667,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4911.666999999987
+  },
+  {
+   "name": "Nic",
+   "submitted": "2026-11-27 15:24",
+   "status": "ok",
+   "value": 131235.77,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 2445.7699999999895
+  },
+  {
+   "name": "Sara",
+   "submitted": "2026-11-27 11:37",
+   "status": "ok",
+   "value": 132081.123,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3291.1229999999923
+  },
+  {
+   "name": "Sathish Sanjith Nithish",
+   "submitted": "2026-11-27 15:29",
+   "status": "ok",
+   "value": 133701.667,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4911.666999999987
+  },
+  {
+   "name": "Soh Kai Xun",
+   "submitted": "2026-11-27 11:42",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Thomas Lee Jiajun",
+   "submitted": "2026-11-27 11:39",
+   "status": "ok",
+   "value": 132325.25,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3535.25
+  },
+  {
+   "name": "Thuzar Thiri Khit",
+   "submitted": "2026-11-27 11:43",
+   "status": "ok",
+   "value": 132004.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3214.0
+  },
+  {
+   "name": "vivienne",
+   "submitted": "2026-11-27 15:19",
+   "status": "error",
+   "error": "ValueError: Unable to parse string '1,039' at position 324",
+   "history_rows": 2000,
+   "checked": false
+  },
+  {
+   "name": "xena lai",
+   "submitted": "2026-11-27 11:43",
+   "status": "ok",
+   "value": 133701.667,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4911.666999999987
+  },
+  {
+   "name": "Zachery Swee Zhi Wen",
+   "submitted": "2026-11-27 15:29",
+   "status": "ok",
+   "value": 133701.667,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4911.666999999987
+  },
+  {
+   "name": "Zheng JunJie",
+   "submitted": "2026-11-27 15:34",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  }
+ ],
+ "actual": 128790.0,
+ "baseline_off_by": 1310.0,
+ "ranked": [
+  {
+   "name": "Jerrell Goh Jing Rui",
+   "submitted": "2026-11-27 15:29",
+   "status": "ok",
+   "value": 128914.929,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 124.92900000000373
+  },
+  {
+   "name": "Ilhan",
+   "submitted": "2026-11-27 15:28",
+   "status": "ok",
+   "value": 129908.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1118.0
+  },
+  {
+   "name": "haajurudeene",
+   "submitted": "2026-11-27 15:15",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "jyoung",
+   "submitted": "2026-11-27 15:19",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "KAELAN CHIUH TING JEE",
+   "submitted": "2026-11-27 15:20",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Kevin",
+   "submitted": "2026-11-27 11:36",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Ko Shao Hong",
+   "submitted": "2026-11-27 15:31",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Lim Xu Kang",
+   "submitted": "2026-11-27 11:35",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Loh Hao Chen Jayven",
+   "submitted": "2026-11-27 12:43",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Matthew",
+   "submitted": "2026-11-27 15:54",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Max Tum",
+   "submitted": "2026-11-27 11:43",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Soh Kai Xun",
+   "submitted": "2026-11-27 11:42",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Zheng JunJie",
+   "submitted": "2026-11-27 15:34",
+   "status": "ok",
+   "value": 130100.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1310.0
+  },
+  {
+   "name": "Kor Zong You",
+   "submitted": "2026-11-27 11:41",
+   "status": "ok",
+   "value": 130479.442,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 1689.4419999999955
+  },
+  {
+   "name": "Nic",
+   "submitted": "2026-11-27 15:24",
+   "status": "ok",
+   "value": 131235.77,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 2445.7699999999895
+  },
+  {
+   "name": "jun fu",
+   "submitted": "2026-11-27 11:44",
+   "status": "ok",
+   "value": 131864.548,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3074.54800000001
+  },
+  {
+   "name": "Thuzar Thiri Khit",
+   "submitted": "2026-11-27 11:43",
+   "status": "ok",
+   "value": 132004.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3214.0
+  },
+  {
+   "name": "Sara",
+   "submitted": "2026-11-27 11:37",
+   "status": "ok",
+   "value": 132081.123,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3291.1229999999923
+  },
+  {
+   "name": "Thomas Lee Jiajun",
+   "submitted": "2026-11-27 11:39",
+   "status": "ok",
+   "value": 132325.25,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3535.25
+  },
+  {
+   "name": "kieran aw xu rui",
+   "submitted": "2026-11-27 15:27",
+   "status": "ok",
+   "value": 132599.2,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3809.2000000000116
+  },
+  {
+   "name": "Joash V. Wong",
+   "submitted": "2026-11-27 11:45",
+   "status": "ok",
+   "value": 132702.0,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 3912.0
+  },
+  {
+   "name": "Addie",
+   "submitted": "2026-11-27 11:43",
+   "status": "ok",
+   "value": 133006.351,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4216.350999999995
+  },
+  {
+   "name": "MUSTAFA MEHREEN",
+   "submitted": "2026-11-27 11:30",
+   "status": "ok",
+   "value": 133701.667,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4911.666999999987
+  },
+  {
+   "name": "Sathish Sanjith Nithish",
+   "submitted": "2026-11-27 15:29",
+   "status": "ok",
+   "value": 133701.667,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4911.666999999987
+  },
+  {
+   "name": "xena lai",
+   "submitted": "2026-11-27 11:43",
+   "status": "ok",
+   "value": 133701.667,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4911.666999999987
+  },
+  {
+   "name": "Zachery Swee Zhi Wen",
+   "submitted": "2026-11-27 15:29",
+   "status": "ok",
+   "value": 133701.667,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4911.666999999987
+  },
+  {
+   "name": "Balaji Elakkiya",
+   "submitted": "2026-11-29 09:35",
+   "status": "ok",
+   "value": 133717.994,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 4927.994000000006
+  },
+  {
+   "name": "Hpone Hein Htet",
+   "submitted": "2026-11-27 11:42",
+   "status": "ok",
+   "value": 134550.5,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 5760.5
+  },
+  {
+   "name": "Enzo",
+   "submitted": "2026-11-27 23:22",
+   "status": "ok",
+   "value": 134980.256,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 6190.255999999994
+  },
+  {
+   "name": "Julia Choa Xin Yue",
+   "submitted": "2026-11-27 14:54",
+   "status": "ok",
+   "value": 136751.114,
+   "history_rows": 2000,
+   "checked": true,
+   "off_by": 7961.114000000001
+  }
+ ],
+ "no_number": [
+  {
+   "name": "vivienne",
+   "submitted": "2026-11-27 15:19",
+   "status": "error",
+   "error": "ValueError: Unable to parse string '1,039' at position 324",
+   "history_rows": 2000,
+   "checked": false
+  }
+ ]
+}
