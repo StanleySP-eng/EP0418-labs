@@ -1,0 +1,70 @@
+{
+ "lab": "6",
+ "title": "How many taxis at 6 pm on Friday?",
+ "close": "2026-12-07",
+ "target": "2026-12-07",
+ "lock": "submit",
+ "history_rows": 4573,
+ "baseline": 3317.0,
+ "entries": [
+  {
+   "name": "Enzo",
+   "submitted": "2026-11-25 20:26",
+   "status": "ok",
+   "value": 2723.495,
+   "history_rows": 4272,
+   "checked": true,
+   "off_by": 1183.505
+  },
+  {
+   "name": "Julia Choa Xin Yue",
+   "submitted": "2026-10-22 21:17",
+   "status": "ok",
+   "value": 1368.0,
+   "history_rows": 3473,
+   "checked": true,
+   "off_by": 2539.0
+  },
+  {
+   "name": "Kevin",
+   "submitted": "2026-11-27 11:05",
+   "status": "ok",
+   "value": 5277.989,
+   "history_rows": 4341,
+   "checked": true,
+   "off_by": 1370.9889999999996
+  }
+ ],
+ "actual": 3907.0,
+ "baseline_off_by": 590.0,
+ "ranked": [
+  {
+   "name": "Enzo",
+   "submitted": "2026-11-25 20:26",
+   "status": "ok",
+   "value": 2723.495,
+   "history_rows": 4272,
+   "checked": true,
+   "off_by": 1183.505
+  },
+  {
+   "name": "Kevin",
+   "submitted": "2026-11-27 11:05",
+   "status": "ok",
+   "value": 5277.989,
+   "history_rows": 4341,
+   "checked": true,
+   "off_by": 1370.9889999999996
+  },
+  {
+   "name": "Julia Choa Xin Yue",
+   "submitted": "2026-10-22 21:17",
+   "status": "ok",
+   "value": 1368.0,
+   "history_rows": 3473,
+   "checked": true,
+   "off_by": 2539.0
+  }
+ ],
+ "no_number": []
+}
