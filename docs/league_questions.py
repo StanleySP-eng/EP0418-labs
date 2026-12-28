@@ -55,6 +55,10 @@ LABS = {
               week=("2026-12-07", "2026-12-13"), cols=TAXI_COLS,
               ask="Taxis available in the 18 o'clock reading on the Friday of the target week.",
               baseline_says="the 18 o'clock reading on the last Friday so far"),
+}
+# Paused 28 Dec 2026: Weeks 12-13 are online and self-paced, so Labs 7 and 8 have no round.
+# Put an entry back into LABS to run it again (its dates would need updating).
+PAUSED = {
     "7": dict(title="What will the next Cat A COE premium be?", unit="S$", data="coe.csv", kind="coe",
               close="2027-01-11", cols=COE_COLS,
               ask="The Category A premium at the next COE bidding exercise after entries close.",
